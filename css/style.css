@@ -1,0 +1,52 @@
+html, body {
+    height: 100%;
+}
+
+.container {
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    height: auto !important;
+    width: 1200px;
+    margin: 0 auto;
+    flex-wrap:wrap
+}
+
+
+header, footer {
+    background-color: aqua;
+}
+
+main {
+    background-color: lightblue;
+    flex-grow: 1;
+
+    display: flex;
+    flex-direction: row; 
+}
+
+aside {
+    background-color: lightgreen;
+    width: 200px;
+    flex-shrink: 0; 
+}
+
+.content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.menu div {
+    background-color: coral;
+    padding: 10px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
